@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm:*)",
+      "Bash(mv:*)",
+      "Bash(pwsh:*)",
+      "Bash(nasm:*)",
+      "Bash(chmod:*)",
+      "Bash(touch:*)",
+      "Bash(./scripts/build-c.sh:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": []
+  }
+}
